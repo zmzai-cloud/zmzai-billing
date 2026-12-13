@@ -1,0 +1,29 @@
+{
+  "name": "zmzai-billing",
+  "version": "0.1.0",
+  "private": true,
+  "description": "zmzai 计量·计费中台：usage 事件账本、成本可见、统一 entitlement 校验与支付网关（Paddle）",
+  "scripts": {
+    "dev": "next dev -p 3005",
+    "build": "next build",
+    "start": "next start -p 3005",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@zmzai/contracts": "github:zmzai-cloud/zmzai-contracts#main",
+    "mongoose": "8.24.1",
+    "next": "15.5.21",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "zod": "3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.1",
+    "@types/react": "19.2.17",
+    "@types/react-dom": "19.2.3",
+    "typescript": "5.9.3",
+    "vitest": "^4.1.10"
+  },
+  "packageManager": "pnpm@10.34.5+sha512.a4ee05f2f73658255bd6a89859c065a45c28a57daefae2c893a168ee2b73168c37b91e83e57ea67654ad03f03031746430e8bce38e362e042605fb8abc80192e"
+}
